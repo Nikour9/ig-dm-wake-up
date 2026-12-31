@@ -55,3 +55,7 @@ Testing so far used a simulated Instagram in Chromium, not the live site.
 
 - **The page always reloads:** Instagram has probably changed its DM connection, so the script is using its fallback.
 - **Messages are still missing:** set `ALWAYS_RELOAD` to `true`.
+
+## License
+
+[MIT](LICENSE)

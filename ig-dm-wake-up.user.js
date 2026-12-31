@@ -4,6 +4,7 @@
 // @version      1.0.0
 // @description  Silently catches up Instagram Web DMs when you come back to a backgrounded tab or browser. Falls back to a page reload only if that fails.
 // @author       Nikour9
+// @license      MIT
 // @homepageURL  https://github.com/Nikour9/ig-dm-wake-up
 // @supportURL   https://github.com/Nikour9/ig-dm-wake-up/issues
 // @updateURL    https://raw.githubusercontent.com/Nikour9/ig-dm-wake-up/main/ig-dm-wake-up.user.js
